@@ -1,0 +1,6 @@
+{
+  "name": "chain-reaction-band",
+  "version": "0.1.0",
+  "description": "Shows the roshaw-chain-reaction task chain above the chat input: a colour-coded chip per link, click to jump; parent/prev/next inside a link.",
+  "types": "./types/index.d.ts"
+}

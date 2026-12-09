@@ -1,0 +1,14 @@
+{
+  "name": "roshaw-local",
+  "description": "Roshaw's local mods",
+  "owner": {
+    "name": "Roshaw"
+  },
+  "plugins": [
+    {
+      "name": "chain-reaction-band",
+      "source": "./plugins/chain-reaction-band",
+      "description": "Chain-reaction status band above the prompt (collapsible, SVG status icons, click-to-jump links)"
+    }
+  ]
+}
